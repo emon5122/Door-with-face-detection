@@ -1,7 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>nexisltd/.github",
-    "config:base"
-  ]
+  "extends": ["github>nexisltd/.github"]
 }
